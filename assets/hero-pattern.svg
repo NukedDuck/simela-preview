@@ -1,0 +1,19 @@
+<svg width="1000" height="800" viewBox="0 0 1000 800" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M800 400 A200 200 0 0 1 1000 600 H800 Z" fill="#ffb10a"></path>
+<path d="M400 500 H500 A100 100 0 0 0 600 400 H500 A100 100 0 0 0 400 500 Z" fill="#835be3"></path>
+<path d="M300 600 H400 A100 100 0 0 0 500 500 H400 A100 100 0 0 0 300 600 Z" fill="#ffb10a"></path>
+<path d="M400 0 V200 A200 200 0 0 0 600 400 V200 A200 200 0 0 0 400 0 Z" fill="#ef5074"></path>
+<path d="M1000 200 H800 A200 200 0 0 0 600 400 H800 A200 200 0 0 0 1000 200 Z" fill="#835be3"></path>
+<path d="M1000 600 H800 A200 200 0 0 0 600 800 H800 A200 200 0 0 0 1000 600 Z" fill="#835be3"></path>
+<path d="M400 600 H200 A200 200 0 0 0 0 800 H200 A200 200 0 0 0 400 600 Z" fill="#f0eff3"></path>
+<circle cx="550" cy="550" r="30" fill="#835be3"></circle>
+<circle cx="961" cy="392" r="30" fill="#ef5074"></circle>
+<path d="M600 500 A100 100 0 1 1 700 600 H600 Z" fill="#f0eff3"></path>
+<path d="M1000 0 H900 A100 100 0 1 0 1000 100 Z" fill="#f0eff3"></path>
+<path d="M1000 0 H950 A50 50 0 1 0 1000 50 Z" fill="#835be3"></path>
+<path d="M600 600 H500 A100 100 0 1 0 600 700 Z" fill="#f0eff3"></path>
+<path d="M600 600 H550 A50 50 0 1 0 600 650 Z" fill="#ef5074"></path>
+<path d="M600 550 A50 50 0 1 1 650 600 H600 Z" fill="#ffb10a"></path>
+<path d="M600 100 A100 100 0 1 1 700 200 H600 Z" fill="#f0eff3"></path>
+<path d="M600 150 A50 50 0 1 1 650 200 H600 Z" fill="#ffb10a"></path>
+</svg>
