@@ -15,5 +15,4 @@
 <path d="M600 600 H550 A50 50 0 1 0 600 650 Z" fill="#ef5074"></path>
 <path d="M600 550 A50 50 0 1 1 650 600 H600 Z" fill="#ffb10a"></path>
 <path d="M600 100 A100 100 0 1 1 700 200 H600 Z" fill="#f0eff3"></path>
-<path d="M600 150 A50 50 0 1 1 650 200 H600 Z" fill="#ffb10a"></path>
-</svg>
+<path d="M600 150 A50 50 0 1 1 650 200 H600 Z" fill="#ffb10a"></path></svg>
